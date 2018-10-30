@@ -1,4 +1,4 @@
-The Connection class represent an established network connection. Instances of the class may be moved, but are not copyable.  This class takes one template argument, which is normally `TCPSocket`. As such, `TCPConnection` is equivalent to `Connection<TCPSocket>`.
+The Connection class represents an established network connection. Instances of the class may be moved, but are not copyable.  This class takes one template argument, which is normally `TCPSocket`. As such, `TCPConnection` is equivalent to `Connection<TCPSocket>`.
 
 A custom Socket type may be passed as a template argument to Connection. This type must be move-constructable, move-assignable, implement the following methods:
 
