@@ -28,4 +28,24 @@ MethodError is a subclass of `StringError`. It is normally thrown when C library
 
 # InvalidStateError
 
-InvalidStateError is a subclass of 
+`InvalidStateError` is a subclass of `StringError` It is thrown a method is called on a class in an incorrect state to perform the method.
+
+## Fields
+
+| Name | Description |
+| --- | --- |
+|`const std::string class_name` | The name of the class. |
+|`const std::string function_name` | The name of the function called. |
+|`const std::string message` | Any additional information. |
+
+# InvalidSocketError 
+
+`InvalidSocketError` is a subclass of `InvalidStateError`. It is thrown when an operation is attempted on an invalid socket.
+
+# SocketReadError
+
+`SocketReadError` is a subclass of `MethodError`. It is thrown on an error with a call to `recv()`
+
+# SocketWriteError
+
+`SocketWriteError` is a subclass of `MethodError`. It is thrown on an error with a call to `send()`
