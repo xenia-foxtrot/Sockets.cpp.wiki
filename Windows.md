@@ -1,4 +1,4 @@
-Windows requires that [WSAStartup](https://docs.microsoft.com/en-us/windows/desktop/api/winsock/nf-winsock-wsastartup) to be called before using Winsock. You may choose to do that manually when using sockets.cpp, but this library provides a cross-platform way to do this automatically.
+Windows requires [WSAStartup](https://docs.microsoft.com/en-us/windows/desktop/api/winsock/nf-winsock-wsastartup) to be called before using Winsock. You may choose to do that manually when using sockets.cpp, but this library provides a cross-platform way to do this automatically.
 
 # sockets::abl::win32::WinSockDLL
 
