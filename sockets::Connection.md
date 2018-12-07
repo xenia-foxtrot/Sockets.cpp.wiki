@@ -15,7 +15,7 @@ Normally this class is not instantiated directly, but created using the `connect
 Reads up to n bytes from the network. Returns a reference to a `ByteBuffer` containing the data read. If no data is available, this method blocks until ready.
 
 ### Throws
-`ClosedError` is the connection is marked as closed.
+`ClosedError` if the connection is marked as closed.
 
 `InvalidSocketError` if the socket is invalid.
 
@@ -26,7 +26,7 @@ Reads up to n bytes from the network. Returns a reference to a `ByteBuffer` cont
 Reads exactly n bytes. Returns a reference to a `ByteBuffer` containing the data read. This method blocks until exactly `n` bytes are read, or an exception is thrown.
 
 ### Throws
-`ClosedError` is the connection is marked as closed.
+`ClosedError` if the connection is marked as closed.
 
 `InvalidSocketError` if the socket is invalid.
 
@@ -37,7 +37,7 @@ Reads exactly n bytes. Returns a reference to a `ByteBuffer` containing the data
 Reads data until `delim` is encountered. Returns a reference to a `ByteBuffer` containing all data read up to the delimiter. Any bytes read after the delimiter are discarded. This method blocks until the delimiter is encountered.
 
 ### Throws
-`ClosedError` is the connection is marked as closed.
+`ClosedError` if the connection is marked as closed.
 
 `InvalidSocketError` if the socket is invalid.
 
