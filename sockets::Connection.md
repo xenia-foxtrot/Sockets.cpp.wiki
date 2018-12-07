@@ -16,7 +16,9 @@ Reads up to n bytes from the network. Returns a reference to a `ByteBuffer` cont
 
 ### Throws
 `ClosedError` is the connection is marked as closed.
+
 `InvalidSocketError` if the socket is invalid.
+
 `SocketReadError` may be thrown by the internal socket class from a `read()` call.
 
 ## Connection::read_exactly(size_t n)
@@ -25,7 +27,9 @@ Reads exactly n bytes. Returns a reference to a `ByteBuffer` containing the data
 
 ### Throws
 `ClosedError` is the connection is marked as closed.
+
 `InvalidSocketError` if the socket is invalid.
+
 `SocketReadError` may be thrown by the internal socket class from a `read()` call.
 
 ## template<size_t delim_size> Connection::read_until(const ByteString<delim_size>& delim)
@@ -34,7 +38,9 @@ Reads data until `delim` is encountered. Returns a reference to a `ByteBuffer` c
 
 ### Throws
 `ClosedError` is the connection is marked as closed.
+
 `InvalidSocketError` if the socket is invalid.
+
 `SocketReadError` may be thrown by the internal socket class from a `read()` call.
 
 ## template<typename Iter> Connection::write(Iter begin, Iter end)
